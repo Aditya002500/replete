@@ -1,0 +1,1 @@
+- [Expo web + react-native-maps](expo-web-maps.md) — react-native-maps breaks web bundling entirely; split map component by platform extension instead.
